@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1778180390193",
+    "merchant": "Reliance Smart",
+    "date": "2026-05-08",
+    "total": 1185,
+    "lineItems": [
+      {
+        "name": "Aashirvaad Atta 5kg",
+        "price": 245
+      },
+      {
+        "name": "Amul Butter 500g",
+        "price": 280
+      },
+      {
+        "name": "Maggi Masala 12Pk",
+        "price": 168
+      },
+      {
+        "name": "Patanjali Honey 250g",
+        "price": 220
+      },
+      {
+        "name": "Surf Excel Liquid 1L",
+        "price": 216
+      }
+    ],
+    "imageUrl": "http://localhost:5000/uploads/receipt-1778180387250-962101344.png",
+    "status": "confirmed",
+    "createdAt": "2026-05-07T18:59:50.193Z"
+  }
+]
